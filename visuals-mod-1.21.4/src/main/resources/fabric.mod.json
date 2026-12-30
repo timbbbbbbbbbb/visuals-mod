@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"visuals","version":"1.0.0","name":"Visuals","environment":"client",
+ "entrypoints":{"client":["visuals.Visuals"]},"mixins":["visuals.mixins.json"],
+ "depends":{"minecraft":"1.21.4","fabricloader":">=0.16.0","java":">=21","fabric-api":"*"}}
